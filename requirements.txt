@@ -1,0 +1,7 @@
+# Install these separately before using this file:
+# - Python 3.10 or newer (check with: python3 --version)
+# - Google Chrome (the script always uses your installed Chrome)
+# pip installs Python packages only; it cannot install Python or Chrome.
+
+# Playwright version tested with this script.
+playwright==1.63.0

@@ -1,0 +1,15 @@
+# Run logs contain school names, Strata links and reservation details
+logs/
+
+# Reservation data
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
